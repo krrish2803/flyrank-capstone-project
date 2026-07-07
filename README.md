@@ -2,33 +2,16 @@
 
 A frontend capstone project built as part of the AI-Assisted Frontend Development track. This repository serves as the foundation for exploring AI-assisted development workflows using Claude Code.
 
-## Goals
+## Project Context
 
-- Build a real-world frontend application from concept to deployment
-- Leverage AI-assisted development tools for productivity and code quality
-- Practice clean architecture, version control, and collaboration patterns
-- Demonstrate proficiency in modern frontend technologies
+This repository is my submission for the **AI-Assisted Frontend Development track** capstone. The assignment involves setting up a version-controlled project with Claude Code as the AI coding assistant, then building a frontend application using AI-assisted workflows.
 
 ## Planned Stack
 
 - **Language:** HTML / CSS / JavaScript (with potential migration to React or Next.js)
 - **Tooling:** Node.js, npm
-- **AI Assistant:** Claude Code
+- **AI Assistant:** Claude Code via OpenCode
 - **Version Control:** Git with Conventional Commits
-
-## Setup
-
-```bash
-# clone the repository
-git clone <repo-url>
-cd <repo-name>
-
-# install dependencies (when added)
-npm install
-
-# start development server (when configured)
-npm run dev
-```
 
 ## Conventions
 
