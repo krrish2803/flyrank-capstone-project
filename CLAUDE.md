@@ -28,3 +28,8 @@ Frontend capstone project — AI-Assisted Frontend Development track.
 2. Stage and commit logically grouped changes.
 3. Run relevant checks before finalizing commits.
 4. Update README when setup or conventions change.
+
+## Project Rules (Learned from Drill)
+1. **Test-before-merge:** Always include tests in the prompt ("write it, then write tests and run them"). Never accept generated code without a passing test suite.
+2. **Spec edge cases explicitly:** Vague prompts miss whitespace trimming, optional fields, and bounds checking. Include constraints (min/max, required/optional, format regex) directly in the prompt.
+3. **Verify ARIA and semantics manually:** AI can generate `aria-describedby` IDs that don't match actual element IDs. Always spot-check accessibility attributes in the rendered HTML.
